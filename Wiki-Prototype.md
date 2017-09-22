@@ -14,5 +14,5 @@ Melissa: Gui - Create User request. Backend - Create a class of  groups, Users, 
 
 Daniel: Create groups, select classes
 
-Amy: Design GUI and creating functionality ffor the pages to link together
+Amy: Design GUI and creating functionality for the pages to link together
 
