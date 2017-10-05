@@ -8,11 +8,11 @@ Users can add their friends or other users who they meet through the app. Users 
 
 Roles 
 
-Adam: Google maps integration
+Adam: Google maps integration, Markers on Map.
 
-Melissa: Gui - Create User request. Backend - Create a class of  groups, Users, and courses with a database of classes, users, and locations.
+Melissa: Back-End - Create database of courses, users, and locations.
 
-Daniel: Create groups, select classes
+Daniel: Back-End - Create database of courses, users, and locations.
 
-Amy: Design GUI and creating functionality for the pages to link together
+Amy: Design GUI, login authentication, and creating functionality for the pages to link together.
 
