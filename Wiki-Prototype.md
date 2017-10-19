@@ -1,18 +1,24 @@
+MVP:
+ 
+Users will be able to log in and create their own personal account. In their account, they will have options to create groups ,find groups to study with using google maps, select their courses, and log out.The create groups option should allow users to fill in inputs for course, start and end time, specify number of people, and choose a location among three buttons. The find friends using google maps button should generate a map with all groups currently studying. Select Courses will be able to let users add to their list of classes at any time. Log out should allow users to log out of their accounts. 
+During the Beta Release stage, we are modifying parts of the app, which include changing structure of the Create Groups Page, where we are adding a drop down option (Spinner) to pick location, users will be able to join a group with a "Join" Button that will be displayed by tapping a marker on the map, and increment the number of people in the group.
 
-MVP
-Users will be able to log and create their own personal account. Using these accounts the will be able to find people/groups. The Request to study feature will provide users to be able to ask other users that have formed groups to join. Users will be able to create their own groups for other users to join. Users will be able to update their list of classes at any time.
+Add on features:
 
-Add on features
-Users can add their friends or other users who they meet through the app. Users can see other study groups. Users will have a calendar listing office hours, exams, dates they plan on studying etc. Users will be able to message each other.
+Markers will be filtered. A new App Icon will be created. Users can add their friends or other users who they meet through the app. Users can see other study groups. 
 
+Roles:
+ 
+Adam: Markers generated will be generated on Map, testing.
 
-Roles 
+Melissa: Updating the GitHub Wiki, Updating the team contract, testing. 
 
-Adam: Google maps integration, Markers on Map.
+Daniel: Landing Page, YouTube video.
 
-Melissa: Back-End - Create database of courses, users, and locations.
+Amy: Adding a drop down (spinner) to the Create Groups option page.
 
-Daniel: Back-End - Create database of courses, users, and locations.
+On-Boarding preparation:
 
-Amy: Design GUI, login authentication, and creating functionality for the pages to link together.
+New developers: 
 
+Roles: 
