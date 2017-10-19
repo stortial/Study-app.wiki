@@ -11,7 +11,7 @@ Add on features:
 Roles:
  
 Adam: Markers generated will be generated on Map, testing.
-Melissa: Updating the GitHub Wiki for On-Boarding, Updating the team contract, testing. 
+Melissa: Updating the GitHub Wiki for On-Boarding, Updating the team contract, testing.
 Daniel: Landing Page, YouTube video.
 Amy: Adding a drop down (spinner) to the Create Groups option page.
 
