@@ -6,7 +6,7 @@ User will be able to log in and create their own personal account. In their acco
 
 Add on features:
 
-  Markers will be filtered. A new App Icon will be created. Users can add their friends or other users who they meet through the app. Users can see other study groups. 
+Markers will be filtered. A new app icon will be created. Users can add their friends or other users who they meet through the app.
 
 Roles:
  
