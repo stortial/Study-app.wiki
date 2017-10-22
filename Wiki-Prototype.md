@@ -1,8 +1,8 @@
 MVP:
  
-User will be able to use Google Sign-in to login and create their own personal account. In their account, they will have options to create groups ,find groups to study with using google maps, select their courses, and log out.The create groups option should allow users create a new group by filling in inputs for course, start and end time, specify number of people, and choose a location among three buttons, which will be then be displayed on the map. The find friends using google maps button should generate a map with all groups currently studying. Select Courses will be able to let users add courses to their list of classes at any time. Log out should allow users to log out of their accounts. 
+User will be able to use Google Sign-in to login and create their own personal account. In their account, they will have options to create groups ,find groups to study with using google maps, and log out.The create groups option should allow users create a new group by filling in inputs for course, start and end time, specify number of people, and choose a location among three buttons, which will be then be displayed on the map. The find friends using google maps button should generate a map with all groups currently studying. Log out should allow users to log out of their g-mail accounts. 
 
-  During the Beta Release stage, we are modifying parts of the app, which include changing structure of the Create Groups Page, where we are adding a drop down option (Spinner) to pick location, users will be able to join a group with a "Join" Button that will be displayed by tapping a marker on the map, and increment the number of people in the group.
+  During the Beta Release stage, we are modifying parts of the app, which include changing structure of the Create Groups Page, where we are adding a pop up menu to pick location, and cleaning up our code.
 
 Add on features:
 
@@ -20,6 +20,12 @@ Amy: Adding a drop down (spinner) to the Create Groups option page.
 
 On-Boarding preparation:
 
-New developers: 
+Tasks for new Studiquest developers: 
 
-Roles: 
+Daniel's Task: Program a button to remove a user's course in the SelectCourses class. The User's course should be removed from their course list in the database.
+
+Melissa's task: Add a Time Picker widget to replace the "start time" and "end time" text input boxes in the CreateGroups class. When times are picked, the times should be stored in the database when the "Create Group" button is pressed.
+
+Adam's task: Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
+
+Amy's task: Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class strings, also create a Splash Screen before our google sign in page.
