@@ -22,12 +22,17 @@ Amy: Adding a pop up menu to the Create Groups option page.
 
 **On-Boarding For new Studiquest developers:**
 
+Studiquest is an app to help students find other students to study with on UB's North campus using Google Maps. 
+Our goal is for students to build friendships, attain better understanding of concepts using collaborative learning, and have them engage with people, where under normal circumstances, would not likely meet them in big lecture halls.  
+
+This App uses Android studio as our front end and Firebase as our backend. 
+
 Tasks: (Amy's task is recommended to get done first) 
 
-Daniel's Task: Program a button to remove a user's course in the SelectCourses class. The User's course should be removed from their course list in the database.
+Task 1(Daniel's): Program a button to remove a user's course in the SelectCourses class. The User's course should be removed from their course list in the database.
 
-Melissa's task: Add a Time Picker widget to replace the "start time" and "end time" text input boxes in the CreateGroups class. When times are picked, the times should be stored in the database when the "Create Group" button is pressed.
+Task 2(Melissa's): Add a Time Picker widget to replace the "start time" and "end time" text input boxes in the CreateGroups class. When times are picked, the times should be stored in the database when the "Create Group" button is pressed.
 
-Adam's task: Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
+Task 3(Adam): Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
 
-Amy's task: Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class and their strings values, also create a Splash Screen before our google sign in page.
+Task 4(Amy): Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class and their strings values, also create a Splash Screen before our google sign in page.
