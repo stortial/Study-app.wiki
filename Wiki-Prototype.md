@@ -30,4 +30,4 @@ Melissa's task: Add a Time Picker widget to replace the "start time" and "end ti
 
 Adam's task: Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
 
-Amy's task: Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class strings, also create a Splash Screen before our google sign in page.
+Amy's task: Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class and their strings values, also create a Splash Screen before our google sign in page.
