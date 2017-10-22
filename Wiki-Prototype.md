@@ -6,9 +6,9 @@ User will be able to use Google Sign-in to login and create their own personal a
 
 Add on features:
 
-Markers will be filtered. A new app icon will be created. Users can add their friends or other users who they meet through the app.
+Markers will be filtered. A new app icon will be created. Add a splash page before the google sign-in. Users can add their friends or other users who they meet through the app.
 
-Roles:
+Beta Release Roles:
  
 Adam: Markers generated will be generated on Map, testing.
 
@@ -16,11 +16,13 @@ Melissa: Updating the GitHub Wiki for On-Boarding, Updating the team contract, t
 
 Daniel: Landing Page, YouTube video.
 
-Amy: Adding a drop down (spinner) to the Create Groups option page.
+Amy: Adding a pop up menu to the Create Groups option page.
 
-On-Boarding preparation:
+--------------------------------------------------------------------------------------------------------------------------
 
-Tasks for new Studiquest developers: 
+**On-Boarding For new Studiquest developers:**
+
+Tasks: (Amy's task is recommended to get done first) 
 
 Daniel's Task: Program a button to remove a user's course in the SelectCourses class. The User's course should be removed from their course list in the database.
 
