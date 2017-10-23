@@ -84,9 +84,7 @@ On Github, create a branch for your task (either task 1, 2, 3, 4)
 
 To test these Time Pickers, we will provide you access to our Firebase account, where you will see the picked times when you create a group in our database of groups.
 
-**Task 3(Adam's):** Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
-
-
+**Task 3(Adam's):** Set boundaries on the latitude and longitude, since we only need the users to see UB north campus the boundaries should reflect that.
 
 **Task 4(Amy's)**: Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class and their strings values, also create a Splash Screen before our google sign in page.
 
