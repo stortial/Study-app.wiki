@@ -25,9 +25,50 @@ Amy: Adding a pop up menu to the Create Groups option page.
 Studiquest is an app to help students find other students to study with on UB's North campus using Google Maps. 
 Our goal is for students to build friendships, attain better understanding of concepts using collaborative learning, and have them engage with people, where under normal circumstances, would not likely meet them in big lecture halls.  
 
-This App uses Android studio as our front end and Firebase as our backend. 
+This App uses Android studios as our front-end and Firebase as our back-end. 
 
-Tasks: (Amy's task is recommended to get done first) 
+**Instructions**:
+ 
+1) Go to Tools -> Android -> SDK manager 
+SDK Platforms 
+
+Please check/install Android 7.0 (Nougat) and above. 
+
+SDK tools 
+
+Verify the following boxes are checked: 
+
+Android SDK Build-Tools
+Android Emulator
+Android SDK Platform-Tools
+Android SDK Tools
+Documentation for Android SDK
+Google Play APK Expansion library
+Google Play services
+Google USB Driver
+Google Web Driver
+Intel x86 Emulator Accelerator (HAXM installer)
+Support repository
+    - ConstraintLayout for Android
+    - Solver for Constaint Layout
+    - Android Support Repository
+    - Google Repository 
+
+2) Go to Build -> Clean Project and Rebuild Project.
+Running the app: 
+
+1) Locate a box at the top of the toolbar between a hammer icon and a play icon. Verify that it is under 'app'
+2) Click the play button to run the app. A 'Select Deployment Target' window should appear. 
+3) To run the app using the emulator, please click 'Create New Virtual Device'. Select Nexus 5X and click on 'Next'. Select Nougat with API level 25 and install. Once it is installed, click 'Finish'. 
+4) Click on the play button again and this time, the Nexus 5X emulator will show on the list of virtual devices. Click on the device and click 'Ok'. 
+5) The project will build and the emulator will appear. It might take quite some time for the emulator to show based on your computer performance so please be patient. 
+6) Once the emulator is booted, the app should run automatically. 
+7) If a prompt appears stating to update the Google play store, proceed to update it. 
+8) In the case where the app does not show, click on the play button again (now with a dot) and it will rebuild and relaunch the app again. 
+
+On Github, create a branch for your task (either task 1, 2, 3, 4)
+
+**Tasks**: (Amy's task is recommended to get done first) 
 
 Task 1(Daniel's): Program a button to remove a user's course in the SelectCourses class. The User's course should be removed from their course list in the database.
 
