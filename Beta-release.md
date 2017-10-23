@@ -58,7 +58,7 @@ Running the app:
 
 On Github, create a branch for your task (either task 1, 2, 3, 4)
 
-**Tasks**: (Amy's task is recommended to get done first) 
+**Tasks**: 
 
 **Task 1(Daniel's)**: Program a button to remove a user's course in the SelectCourses class. The User's course should be removed from their course list in the database.
 
