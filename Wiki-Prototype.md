@@ -72,17 +72,40 @@ On Github, create a branch for your task (either task 1, 2, 3, 4)
 
 **Task 1(Daniel's)**: Program a button to remove a user's course in the SelectCourses class. The User's course should be removed from their course list in the database.
 
+1) Make a xml button (In MyClassesActivity.java and myclasses.xml) that would delete a specific course from a course list. The course deleted from the list should also delete a "course" node in the database (Firebase).
+
 **Task 2(Melissa's)**: Add a Time Picker widget to replace the "start time" and "end time" text input boxes in the CreateGroups class. When times are picked, the times should be stored in the database when the "Create Group" button is pressed.
 
 Procedure:
-1)In the create_groups.xml remove text boxes with the id's "editText12" for "start time" and "editText2" for end time. Replace these text boxes with buttons.
 
-2)Program the buttons to each link to a new page that contains a time picker. The buttons should be labeled "Start Time" and "End Time".
+1) In the create_groups.xml remove text boxes with the id's "editText12" for "start time" and "editText2" for end time. Replace these text boxes with buttons.
 
-3)Program the time pickers to select start time in one picker and end time in the other picker. Once times are selected, the times should be added to the database when the Create Groups is clicked.
+2) Program the buttons to each link to a new page that contains a time picker. The buttons should be labeled "Start Time" and "End Time".
+
+3) Program the time pickers to select start time in one picker and end time in the other picker. Once times are selected, the times should be added to the database when the Create Groups is clicked.
 
 To test these Time Pickers, we will provide you access to our Firebase account, where you will see the picked times when you create a group in our database of groups.
 
 **Task 3(Adam's):** Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
 
+
+
 **Task 4(Amy's)**: Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class and their strings values, also create a Splash Screen before our google sign in page.
+
+1) Fix all the strings and there names that are related to courses at UB ex: string name ""ANAAnatomicalSciences"" should just be "ANA" as well as the actual string name.
+To be clear ANA Anatomical Sciences
+SHOULD BE: ANA 
+Also make sure all the courses/majors are included by looking at UB's undergrad catalog..
+there might be 1 or 2 missing.
+
+2) Then after the string names and string values are all changed, in the select_course.xml layout file there is a bunch of Checkboxs (already created) and would have to make sure that the new string name and values are updated. ex
+
+           <CheckBox
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ANAAnatomicalSciences"<---- should now be ("@string/ANA) 
+       android:id="@+id/check_boxx2"                                     and the value of that string is also ANA
+        style="@style/forcheck_box"
+        android:onClick="selectedItem"/>
+
+Most apps usually have a screen that appears for around 6 seconds with the app's logo and name(ex: Venmo, Spotify), then disappears and proceeds right to the main page..in our case GoogleSignIn (java)
