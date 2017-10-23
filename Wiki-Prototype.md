@@ -29,7 +29,7 @@ This App uses Android studios as our front-end and Firebase as our back-end.
 
 **Instructions**:
  
-1) Go to Tools -> Android -> SDK manager 
+1) In Android Studios, go to Tools -> Android -> SDK manager 
 SDK Platforms 
 
 Please check/install Android 7.0 (Nougat) and above. 
@@ -75,8 +75,6 @@ On Github, create a branch for your task (either task 1, 2, 3, 4)
 1) Make a xml button (In MyClassesActivity.java and myclasses.xml) that would delete a specific course from a course list. The course deleted from the list should also delete a "course" node in the database (Firebase).
 
 **Task 2(Melissa's)**: Add a Time Picker widget to replace the "start time" and "end time" text input boxes in the CreateGroups class. When times are picked, the times should be stored in the database when the "Create Group" button is pressed.
-
-Procedure:
 
 1) In the create_groups.xml remove text boxes with the id's "editText12" for "start time" and "editText2" for end time. Replace these text boxes with buttons.
 
