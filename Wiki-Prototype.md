@@ -70,10 +70,19 @@ On Github, create a branch for your task (either task 1, 2, 3, 4)
 
 **Tasks**: (Amy's task is recommended to get done first) 
 
-Task 1(Daniel's): Program a button to remove a user's course in the SelectCourses class. The User's course should be removed from their course list in the database.
+**Task 1(Daniel's)**: Program a button to remove a user's course in the SelectCourses class. The User's course should be removed from their course list in the database.
 
-Task 2(Melissa's): Add a Time Picker widget to replace the "start time" and "end time" text input boxes in the CreateGroups class. When times are picked, the times should be stored in the database when the "Create Group" button is pressed.
+**Task 2(Melissa's)**: Add a Time Picker widget to replace the "start time" and "end time" text input boxes in the CreateGroups class. When times are picked, the times should be stored in the database when the "Create Group" button is pressed.
 
-Task 3(Adam's): Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
+Procedure:
+1)In the create_groups.xml remove text boxes with the id's "editText12" for "start time" and "editText2" for end time. Replace these text boxes with buttons.
 
-Task 4(Amy's): Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class and their strings values, also create a Splash Screen before our google sign in page.
+2)Program the buttons to each link to a new page that contains a time picker. The buttons should be labeled "Start Time" and "End Time".
+
+3)Program the time pickers to select start time in one picker and end time in the other picker. Once times are selected, the times should be added to the database when the Create Groups is clicked.
+
+To test these Time Pickers, we will provide you access to our Firebase account, where you will see the picked times when you create a group in our database of groups.
+
+**Task 3(Adam's):** Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
+
+**Task 4(Amy's)**: Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class and their strings values, also create a Splash Screen before our google sign in page.
