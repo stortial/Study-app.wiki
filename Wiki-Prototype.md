@@ -10,7 +10,7 @@ Markers will be filtered. A new app icon will be created. Add a splash page befo
 
 Beta Release Roles:
  
-Adam: Markers generated will be generated on Map, testing.
+Adam: Markers will be generated on Map, testing.
 
 Melissa: Updating the GitHub Wiki for On-Boarding, Updating the team contract, testing.
 
@@ -33,6 +33,6 @@ Task 1(Daniel's): Program a button to remove a user's course in the SelectCourse
 
 Task 2(Melissa's): Add a Time Picker widget to replace the "start time" and "end time" text input boxes in the CreateGroups class. When times are picked, the times should be stored in the database when the "Create Group" button is pressed.
 
-Task 3(Adam): Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
+Task 3(Adam's): Filter the Google Maps markers to show only the courses a user is taking (displayed in the Select Courses) in the GoogleMaps class.  
 
-Task 4(Amy): Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class and their strings values, also create a Splash Screen before our google sign in page.
+Task 4(Amy's): Fix the names of courses to Abbreviations (ex. CSE instead of computer science) in the SelectCourse class and their strings values, also create a Splash Screen before our google sign in page.
