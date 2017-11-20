@@ -14,5 +14,9 @@ Once you're signed on, you'll be directed to your Homepage. Your Homepage Gives 
 
 Thank you for using Studiquest and keep studying fun! 
 
+Download the App here!
+
+https://studiquest2017.wixsite.com/studiquest2017
+
 This App uses Android Studios as our front-end and Firebase as our back-end.
 
