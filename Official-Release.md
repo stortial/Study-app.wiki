@@ -12,6 +12,8 @@ Once you're signed on, you'll be directed to your Homepage. Your Homepage Gives 
 
 4) Logout - Sign out of your Google Account
 
+We hope that this App is an easy and effective way for students to connect and learn.
+
 Thank you for using Studiquest and keep studying fun! 
 
 Download the App here!
